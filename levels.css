@@ -1,0 +1,144 @@
+/* Level 1: 2 columns, basic grid */
+#level-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Level 2: Peas span 2 columns */
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+#level-2 .peas {
+  grid-column: span 2;
+}
+
+/* Level 3: 3 columns, onions span 2, carrots span 3 */
+#level-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+#level-3 .onions {
+  grid-column: span 2;
+}
+
+#level-3 .carrots {
+  grid-column: span 3;
+}
+
+/* Level 4: 4 columns, onions/carrots span 2 rows, placed at end */
+#level-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+#level-4 .peas {
+  grid-column: span 2;
+}
+
+#level-4 .onions {
+  grid-column: 3 / span 2;
+  grid-row: span 2;
+}
+
+#level-4 .carrots {
+  grid-column: 4 / span 1;
+  grid-row: span 2;
+}
+
+#level-4 .tomatoes {
+  grid-column: 1 / span 2;
+}
+
+#level-4 .lettuce {
+  grid-column: 2 / span 1;
+}
+
+/* Level 5: 5 columns, specific positioning */
+#level-5 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto;
+}
+
+#level-5 .carrots {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+}
+
+#level-5 .onions {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
+
+#level-5 .lettuce {
+  grid-column: 5;
+  grid-row: 1;
+}
+
+#level-5 .peas {
+  grid-column: 4 / span 2;
+  grid-row: 2;
+}
+
+#level-5 .tomatoes {
+  grid-column: 2;
+  grid-row: 3;
+}
+
+/* Level 6: 5 columns, 4 rows */
+#level-6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto auto;
+}
+
+#level-6 .carrots {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+#level-6 .onions {
+  grid-column: 1;
+  grid-row: 2 / span 2;
+}
+
+#level-6 .peas {
+  grid-column: 2 / span 3;
+  grid-row: 2 / span 2;
+}
+
+#level-6 .tomatoes {
+  grid-column: 5;
+  grid-row: 2 / span 2;
+}
+
+#level-6 .lettuce {
+  grid-column: 1 / span 5;
+  grid-row: 4;
+}
+
+/* Level 7: Responsive columns with repeat and minmax */
+#level-7 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(5ch, 1fr));
+  gap: 2px;
+}
+
+/* Level 8: Auto-fit responsive columns */
+#level-8 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 15ch);
+  grid-auto-rows: 5ch;
+  gap: 2px;
+}
+
+/* Level 9: Advanced responsive with repeat, auto-fit, minmax */
+#level-9 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+  grid-auto-rows: 5rem;
+  gap: 2px;
+}
